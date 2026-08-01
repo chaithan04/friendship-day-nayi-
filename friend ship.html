@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Friendship Day Nayii ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#a18cd1);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:700px;
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:20px;
+text-align:center;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.balloon{
+font-size:90px;
+animation:float 2s infinite;
+}
+
+@keyframes float{
+50%{transform:translateY(-15px);}
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff4081;
+margin-top:15px;
+}
+
+#gift,#letter{
+display:none;
+}
+
+#gift{
+font-size:90px;
+cursor:pointer;
+margin-top:20px;
+}
+
+#letter{
+text-align:left;
+margin-top:20px;
+line-height:1.8;
+max-height:350px;
+overflow:auto;
+background:rgba(255,255,255,.15);
+padding:15px;
+border-radius:15px;
+}
+
+.confetti{
+position:fixed;
+width:8px;
+height:8px;
+background:red;
+top:-10px;
+animation:fall 3s linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(720deg);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💖 Happy Friendship Day Nayii 💖</h1>
+
+<p>A small surprise is waiting for you...</p>
+
+<div id="balloon" class="balloon">🎈</div>
+
+<button onclick="popBalloon()">Pop Balloon 🎈</button>
+
+<div id="gift">🎁</div>
+
+<button id="giftBtn" onclick="openGift()" style="display:none;">Open Gift 🎁</button>
+
+<div id="letter">
+
+<h2>💌 Dear Nayii 💌</h2>
+
+<p>
+
+Happy Friendship Day ❤️
+
+After coming into my life there is a lots of changes in my life.
+
+Ee barpuna airde dumbu yena life is just a piece of empty paper but ee bathi bka it is filled with beautiful lines and colourful pages.
+
+You teached me that life de lover ye bodu nde ijji onji yedde female friend ethinda yaru namma problems happiness ne share manpare.
+
+Life de kelavu decision oriye depuna airde jasthi onji frnd da kende akele na opinion de depuna best because akulu onji perspective de panpare aine artha manthodou athe.
+
+Some times ee panpuna kelavu pathara correct apundu proper adh think manthinda.
+
+Kelvu ora masthe bore apundu apaga nina txt thudu onji small happiness barpundu.
+
+Eee ynk proper adh onji female best friend na meaning dada nde kalpade koriya thank you for that Nayii.
+
+I know yan bakvase kelavu ora patharuve nde but ee aine la kebi korpa thanks for that.
+
+Yena Tulu correct ijji nde gothu undu e aine decode manpuva thank you.
+
+You are not just a friend.
+
+You have a place in my heart, not as a lover or wife, but as my best friend.
+
+I always feel comfortable talking to you because you never judge me.
+
+Thank you for always being there.
+
+❤️ Forever Best Friends ❤️
+
+</p>
+
+<h2 style="text-align:center;">🥰 Happy Friendship Day Once Again Nayii 🥰</h2>
+
+</div>
+
+</div>
+
+<script>
+
+function popBalloon(){
+
+document.getElementById("balloon").innerHTML="💥";
+
+confetti();
+
+setTimeout(function(){
+
+document.getElementById("gift").style.display="block";
+document.getElementById("giftBtn").style.display="inline-block";
+
+},1000);
+
+}
+
+function openGift(){
+
+document.getElementById("gift").innerHTML="🎊";
+
+document.getElementById("letter").style.display="block";
+
+}
+
+function confetti(){
+
+for(let i=0;i<80;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.background="hsl("+Math.random()*360+",100%,50%)";
+
+c.style.animationDuration=(2+Math.random()*2)+"s";
+
+document.body.appendChild(c);
+
+setTimeout(()=>c.remove(),4000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
